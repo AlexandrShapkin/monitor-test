@@ -1,0 +1,10 @@
+[Unit]
+Description=Test Process
+
+[Service]
+ExecStart=/usr/local/bin/test.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
