@@ -2,7 +2,7 @@
 Description=Test Process
 
 [Service]
-ExecStart=/usr/local/bin/test.sh
+ExecStart=/usr/local/bin/test
 Restart=always
 RestartSec=5
 
